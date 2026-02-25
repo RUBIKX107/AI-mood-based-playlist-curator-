@@ -1,0 +1,16 @@
+{
+"name": "mood-playlist-curator",
+"type": "module",
+"scripts": {
+"dev": "vite --host",
+"build": "vite build"
+}, 
+"dependencies": {
+"react": "^18.2.0",
+"react-dom": "^18.2.0"
+},
+"devDependencies": {
+"@vitejs/pluging-react": "^4.2.0",
+"vite": "^5.0.0"
+}
+}
